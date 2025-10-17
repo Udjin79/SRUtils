@@ -33,7 +33,6 @@ Experience in:
 
 ## Contact
 - LinkedIn: [LinkedIn](https://www.linkedin.com/in/iev79/)
-- Telegram: [Telegram](https://t.me/IEV79)
 
 ## Acknowledgements
 Special thanks to the Atlassian community and all contributors to this project.
